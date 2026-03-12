@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardápio | Pizzaria La Bella</title>
+
+    <!-- Favicon (Ícone na aba do navegador) usando SVG Data URL -->
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cpath fill='%23ff7a00' d='M456.3 350.5C409.5 442.2 316.3 504 208 504C93.1 504 0 410.9 0 296C0 187.7 61.8 94.5 153.5 47.7L456.3 350.5z'/%3E%3C/svg%3E">
+
+    <!-- Fontes do Google -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- FontAwesome para Ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/cardapio.css">
+</head>
+
+<body>
+
+    <!-- 1. NAVBAR (Links apontando para index.html, exceto Cardápio) -->
+    <header class="navbar-container" id="navbar">
+        <a href="index.html" class="logo">
+            <div class="logo-icon">
+                <i class="fa-solid fa-pizza-slice"></i>
+            </div>
+            <span>La Bella</span>
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="index.html#sobre">Sobre</a></li>
+            <li><a href="cardapio.html" class="active">Cardápio</a></li>
+            <li><a href="index.html#delivery">Delivery</a></li>
+            <li><a href="index.html#localizacao">Localização</a></li>
+        </ul>
+
+        <div class="hamburger">
+            <div class="line line1"></div>
+            <div class="line line2"></div>
+            <div class="line line3"></div>
+        </div>
+    </header>
+
+    <!-- 2. HEADER DO CARDÁPIO -->
+    <section class="menu-hero">
+        <h1>Nosso <span>Cardápio</span></h1>
+    </section>
+
+    <!-- 3. SEÇÕES DO CARDÁPIO -->
+    <main class="menu-section">
+
+        <!-- CATEGORIA: PIZZAS TRADICIONAIS -->
+        <h2 class="category-title reveal"><i class="fa-solid fa-pizza-slice category-icon"></i> Pizzas Tradicionais</h2>
+        <div class="menu-grid">
+
+            <!-- Item -->
+            <div class="menu-card reveal">
+                <div class="item-header">
+                    <h3 class="item-name">Mussarela</h3>
+                </div>
+                <p class="item-desc">Massa artesanal, molho de tomate fresco, farta camada de mussarela derretida,
+                    azeitonas pretas e orégano.</p>
+                <div class="price-container">
+                    <div class="price-box">
+                        <span class="size-label">Pequena</span>
+                        <span class="price-value">R$ 45,00</span>
+                    </div>
+                    <div class="price-box">
+                        <span class="size-label">Média</span>
+                        <span class="price-value">R$ 55,00</span>
+                    </div>
+                    <div class="price-box">
+                        <span class="size-label">Grande</span>
+                        <span class="price-value">R$ 65,00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item -->
+            <div class="menu-card reveal">
+                <div class="item-header">
+                    <h3 class="item-name">Calabresa</h3>
+                </div>
+                <p class="item-desc">Molho de tomate, fatias generosas de calabresa curada, cebola em rodelas, azeitonas
+                    e orégano.</p>
+                <div class="price-container">
+                    <div class="price-box">
+                        <span class="size-label">Pequena</span>
+                        <span class="price-value">R$ 48,00</span>
+                    </div>
+                    <div class="price-box">
+                        <span class="size-label">Média</span>
+                        <span class="price-value">R$ 58,00</span>
+                    </div>
+                    <div class="price-box">
+                        <span class="size-label">Grande</span>
+                        <span class="price-value">R$ 68,00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item -->
+            <div class="menu-card reveal">
+                <div class="item-header">
+                    <h3 class="item-name">Margherita</h3>
+                </div>
+                <p class="item-desc">Molho de tomate fresco, mussarela de búfala, folhas de manjericão fresco, parmesão
+                    e azeite extra virgem.</p>
+                <div class="price-container">
+                    <div class="price-box">
+                        <span class="size-label">Pequena</span>
+                        <span class="price-value">R$ 50,00</span>
+                    </div>
+                    <div class="price-box">
+                        <span class="size-label">Média</span>
+                        <span class="price-value">R$ 60,00</span>
+                    </div>
+                    <div class="price-box">
+                        <span class="size-label">Grande</span>
+                        <span class="price-value">R$ 72,00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item -->
+            <div class="menu-card reveal">
+                <div class="item-header">
+                    <h3 class="item-name">Portuguesa</h3>
+                </div>
+                <p class="item-desc">Mussarela, presunto cozido, ovos cozidos, ervilha, cebola, azeitonas pretas e
+                    aquele toque de azeite.</p>
+                <div class="price-container">
+                    <div class="price-box">
+                        <span class="size-label">Pequena</span>
+                        <span class="price-value">R$ 55,00</span>
+                    </div>
+                    <div class="price-box">
+                        <span class="size-label">Média</span>
+                        <span class="price-value">R$ 68,00</span>
+                    </div>
+                    <div class="price-box">
+                        <span class="size-label">Grande</span>
+                        <span class="price-value">R$ 78,00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item -->
+            <div class="menu-card reveal">
+                <div class="item-header">
+                    <h3 class="item-name">Frango com Catupiry</h3>
+                </div>
+                <p class="item-desc">Frango desfiado temperado com especiarias da casa, coberto com o autêntico
+                    requeijão Catupiry.</p>
+                <div class="price-container">
+                    <div class="price-box">
+                        <span class="size-label">Pequena</span>
+                        <span class="price-value">R$ 52,00</span>
+                    </div>
+                    <div class="price-box">
+                        <span class="size-label">Média</span>
+                        <span class="price-value">R$ 65,00</span>
+                    </div>
+                    <div class="price-box">
+                        <span class="size-label">Grande</span>
+                        <span class="price-value">R$ 75,00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item -->
+            <div class="menu-card reveal">
+                <div class="item-header">
+                    <h3 class="item-name">Baiana</h3>
+                </div>
+                <p class="item-desc">Calabresa moída, pimenta calabresa, ovos, cebola, pimentão e um toque de parmesão
+                    ralado.</p>
+                <div class="price-container">
+                    <div class="price-box">
+                        <span class="size-label">Pequena</span>
+                        <span class="price-value">R$ 50,00</span>
+                    </div>
+                    <div class="price-box">
+                        <span class="size-label">Média</span>
+                        <span class="price-value">R$ 62,00</span>
+                    </div>
+                    <div class="price-box">
+                        <span class="size-label">Grande</span>
+                        <span class="price-value">R$ 72,00</span>
+                    </div>
+                </div>
+            </div>
+
+        </div> <!-- Fim Grid Tradicionais -->
+
+
+        <!-- CATEGORIA: PIZZAS ESPECIAIS -->
+        <h2 class="category-title reveal"><i class="fa-solid fa-star category-icon"></i> Pizzas Especiais</h2>
+        <div class="menu-grid">
+
+            <!-- Item -->
+            <div class="menu-card reveal">
+                <div class="item-header">
+                    <h3 class="item-name">La Bella (Especial da Casa)</h3>
+                </div>
+                <p class="item-desc">Mussarela, peito de peru defumado, palmito pupunha, bacon crocante, tomate cereja e
+                    cream cheese.</p>
+                <div class="price-container">
+                    <div class="price-box">
+                        <span class="size-label">Pequena</span>
+                        <span class="price-value">R$ 65,00</span>
+                    </div>
+                    <div class="price-box">
+                        <span class="size-label">Média</span>
+                        <span class="price-value">R$ 80,00</span>
+                    </div>
+                    <div class="price-box">
+                        <span class="size-label">Grande</span>
+                        <span class="price-value">R$ 95,00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item -->
+            <div class="menu-card reveal">
+                <div class="item-header">
+                    <h3 class="item-name">Pepperoni Artesanal</h3>
+                </div>
+                <p class="item-desc">Dobro de mussarela derretida coberta com fatias generosas de pepperoni defumado
+                    levemente picante.</p>
+                <div class="price-container">
+                    <div class="price-box">
+                        <span class="size-label">Pequena</span>
+                        <span class="price-value">R$ 60,00</span>
+                    </div>
+                    <div class="price-box">
+                        <span class="size-label">Média</span>
+                        <span class="price-value">R$ 75,00</span>
+                    </div>
+                    <div class="price-box">
+                        <span class="size-label">Grande</span>
+                        <span class="price-value">R$ 88,00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item -->
+            <div class="menu-card reveal">
+                <div class="item-header">
+                    <h3 class="item-name">Quatro Queijos Supremo</h3>
+                </div>
+                <p class="item-desc">Mistura cremosa de mussarela, provolone, autêntico gorgonzola italiano e generoso
+                    catupiry.</p>
+                <div class="price-container">
+                    <div class="price-box">
+                        <span class="size-label">Pequena</span>
+                        <span class="price-value">R$ 62,00</span>
+                    </div>
+                    <div class="price-box">
+                        <span class="size-label">Média</span>
+                        <span class="price-value">R$ 78,00</span>
+                    </div>
+                    <div class="price-box">
+                        <span class="size-label">Grande</span>
+                        <span class="price-value">R$ 90,00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item -->
+            <div class="menu-card reveal">
+                <div class="item-header">
+                    <h3 class="item-name">Camarão ao Pesto</h3>
+                </div>
+                <p class="item-desc">Mussarela, camarões rosa salteados no alho, tomate cereja, finalizada com molho
+                    pesto de manjericão fresco.</p>
+                <div class="price-container">
+                    <div class="price-box">
+                        <span class="size-label">Pequena</span>
+                        <span class="price-value">R$ 75,00</span>
+                    </div>
+                    <div class="price-box">
+                        <span class="size-label">Média</span>
+                        <span class="price-value">R$ 95,00</span>
+                    </div>
+                    <div class="price-box">
+                        <span class="size-label">Grande</span>
+                        <span class="price-value">R$ 115,00</span>
+                    </div>
+                </div>
+            </div>
+
+        </div> <!-- Fim Grid Especiais -->
+
+
+        <!-- CATEGORIA: BEBIDAS -->
+        <h2 class="category-title reveal"><i class="fa-solid fa-martini-glass-citrus category-icon"></i> Bebidas</h2>
+        <div class="menu-grid">
+
+            <!-- Card Refrigerantes -->
+            <div class="menu-card reveal">
+                <div class="item-header">
+                    <h3 class="item-name">Refrigerantes</h3>
+                </div>
+                <p class="item-desc">Coca-Cola, Guaraná Antarctica e Jesus disponíveis.</p>
+
+                <div class="drinks-container">
+                    <div class="drink-price">
+                        <span class="drink-size">Lata (350ml)</span>
+                        <span class="drink-value">R$ 7,00</span>
+                    </div>
+                    <div class="drink-price">
+                        <span class="drink-size">Garrafa (1L)</span>
+                        <span class="drink-value">R$ 12,00</span>
+                    </div>
+                    <div class="drink-price">
+                        <span class="drink-size">Garrafa (2 Litros)</span>
+                        <span class="drink-value">R$ 16,00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card Sucos Naturais -->
+            <div class="menu-card reveal">
+                <div class="item-header">
+                    <h3 class="item-name">Sucos Naturais</h3>
+                </div>
+                <p class="item-desc">Feitos na hora com frutas selecionadas. Sabores: Laranja, Limão Suíço, Morango,
+                    Abacaxi com Hortelã e Maracujá.</p>
+
+                <div class="drinks-container">
+                    <div class="drink-price">
+                        <span class="drink-size">Copo (300ml)</span>
+                        <span class="drink-value">R$ 9,00</span>
+                    </div>
+                    <div class="drink-price">
+                        <span class="drink-size">Copo (500ml)</span>
+                        <span class="drink-value">R$ 13,00</span>
+                    </div>
+                    <div class="drink-price">
+                        <span class="drink-size">Jarra (1 Litro)</span>
+                        <span class="drink-value">R$ 22,00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card Águas e Cervejas -->
+            <div class="menu-card reveal">
+                <div class="item-header">
+                    <h3 class="item-name">Outras Bebidas</h3>
+                </div>
+                <p class="item-desc">Água mineral, H2OH, Cervejas Long Neck e Cervejas Artesanais Locais geladíssimas.
+                </p>
+
+                <div class="drinks-container">
+                    <div class="drink-price">
+                        <span class="drink-size">Água (Sem/Com gás)</span>
+                        <span class="drink-value">R$ 5,00</span>
+                    </div>
+                    <div class="drink-price">
+                        <span class="drink-size">H2OH (Limão/Maçã)</span>
+                        <span class="drink-value">R$ 8,00</span>
+                    </div>
+                    <div class="drink-price">
+                        <span class="drink-size">Cerveja Long Neck</span>
+                        <span class="drink-value">R$ 12,00</span>
+                    </div>
+                </div>
+            </div>
+
+        </div> <!-- Fim Grid Bebidas -->
+
+    </main>
+
+    <!-- Botão Flutuante Delivery (WhatsApp) -->
+    <a href="https://wa.me/5511999999999" target="_blank" class="floating-btn" title="Peça pelo WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- 4. FOOTER -->
+    <footer>
+        <p>&copy; 2023 Pizzaria La Bella. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="js/cardapio.js"></script>
+</body>
+
+</html>

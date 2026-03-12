@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delivery | Pizzaria La Bella</title>
+
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cpath fill='%23ff7a00' d='M456.3 350.5C409.5 442.2 316.3 504 208 504C93.1 504 0 410.9 0 296C0 187.7 61.8 94.5 153.5 47.7L456.3 350.5z'/%3E%3C/svg%3E">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/delivery.css">
+
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <a href="#" class="logo"><i class="fa-solid fa-pizza-slice"></i> La Bella</a>
+        <a href="index.html" class="btn-back">
+            <i class="fa-solid fa-arrow-left"></i> Voltar
+        </a>
+    </nav>
+
+    <div class="main-container">
+        <main>
+            <h2 class="section-title"><i class="fa-solid fa-pizza-slice"></i> Pizzas Tradicionais</h2>
+            <div class="products-grid" id="pizzas-list"></div>
+
+            <h2 class="section-title" style="margin-top: 40px;"><i class="fa-solid fa-star"></i> Pizzas Especiais</h2>
+            <div class="products-grid" id="pizzas-especiais-list"></div>
+
+            <h2 class="section-title" style="margin-top: 40px;"><i class="fa-solid fa-bottle-water"></i> Bebidas</h2>
+            <div class="products-grid" id="bebidas-list"></div>
+        </main>
+
+        <aside class="checkout-sidebar">
+            <div class="card-container">
+                <h3 class="section-title" style="font-size: 1.1rem; margin-top: 0;"><i
+                        class="fa-solid fa-basket-shopping"></i> Carrinho</h3>
+                <div class="cart-items" id="cart-items">
+                    <p style="text-align: center; color: #999; padding: 20px;">Seu carrinho está vazio.</p>
+                </div>
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span id="cart-total-value">R$ 0,00</span>
+                </div>
+            </div>
+
+            <div class="card-container">
+                <h3 class="section-title" style="font-size: 1.1rem; margin-top: 0;">Finalizar</h3>
+                <div class="order-type-tabs">
+                    <div class="type-tab active" data-type="delivery">Delivery</div>
+                    <div class="type-tab" data-type="retirada">Retirada</div>
+                </div>
+
+                <form id="order-form">
+                    <div class="form-group"><label>Nome</label><input type="text" id="cust-name"
+                            placeholder="Seu nome completo" required></div>
+                    <div class="form-group"><label>WhatsApp</label><input type="tel" id="cust-phone"
+                            placeholder="(00) 00000-0000" required></div>
+
+                    <div id="address-fields">
+                        <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 10px;">
+                            <div class="form-group"><label>Rua</label><input type="text" id="cust-street"></div>
+                            <div class="form-group"><label>Nº</label><input type="text" id="cust-number"></div>
+                        </div>
+                        <div class="form-group"><label>Bairro</label><input type="text" id="cust-bairro"></div>
+                    </div>
+
+                    <div class="form-group"><label>Observações</label><textarea id="order-obs" rows="2"
+                            placeholder="Ex: Sem cebola, tirar azeitona..."></textarea></div>
+
+                    <div class="form-group">
+                        <label>Pagamento</label>
+                        <select id="pay-method" required>
+                            <option value="">Escolha...</option>
+                            <option value="Dinheiro">Dinheiro</option>
+                            <option value="Cartão">Cartão (na entrega)</option>
+                            <option value="PIX">PIX</option>
+                        </select>
+                    </div>
+
+                    <div id="troco-field" class="form-group hidden">
+                        <label>Troco para quanto?</label>
+                        <input type="text" id="troco-value" placeholder="Ex: 100">
+                    </div>
+
+                    <button type="submit" class="btn-confirm" id="btn-finalizar" disabled>Enviar para WhatsApp</button>
+                </form>
+            </div>
+        </aside>
+    </div>
+
+    <!-- Botão Voltar ao Topo -->
+    <div class="back-to-top" id="backToTop" title="Voltar ao topo">
+        <i class="fa-solid fa-chevron-up"></i>
+    </div>
+
+    <div class="modal-overlay" id="success-modal">
+        <div class="modal">
+            <i class="fa-solid fa-check-circle"></i>
+            <h2>Pedido Enviado!</h2>
+            <p>Estamos te levando para o WhatsApp para confirmar os detalhes.</p>
+        </div>
+    </div>
+    <script src="js/delivery.js"></script>
+</body>
+
+</html>

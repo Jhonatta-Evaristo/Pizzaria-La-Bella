@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizzaria La Bella | A melhor pizza da cidade</title>
+    <!-- Favicon (Ícone na aba do navegador) usando SVG Data URL -->
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cpath fill='%23ff7a00' d='M456.3 350.5C409.5 442.2 316.3 504 208 504C93.1 504 0 410.9 0 296C0 187.7 61.8 94.5 153.5 47.7L456.3 350.5z'/%3E%3C/svg%3E">
+    <!-- Fontes do Google (Poppins para um visual moderno e legível) -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- FontAwesome para Ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- ==========================================
+         INÍCIO DO CSS (Equivalente ao style.css)
+         ========================================== -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- 1. NAVBAR -->
+    <header class="navbar-container" id="navbar">
+        <a href="#home" class="logo">
+            <div class="logo-icon">
+                <i class="fa-solid fa-pizza-slice"></i>
+            </div>
+            <span>La Bella</span>
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#cardapio">Cardápio</a></li>
+            <li><a href="#delivery">Delivery</a></li>
+            <li><a href="#localizacao">Localização</a></li>
+        </ul>
+
+        <div class="hamburger">
+            <div class="line line1"></div>
+            <div class="line line2"></div>
+            <div class="line line3"></div>
+        </div>
+    </header>
+
+    <!-- 2. SEÇÃO HOME (HERO) -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>A melhor <span>pizza</span> da cidade</h1>
+            <p>Massa artesanal, ingredientes frescos e assada no forno a lenha. Experimente o verdadeiro sabor da Itália
+                na sua mesa.</p>
+            <div class="hero-buttons">
+                <a href="cardapio.html" class="btn btn-primary">Ver Cardápio</a>
+                <a href="delivery.html" class="btn btn-outline">Pedir Delivery</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. SEÇÃO SOBRE -->
+    <section id="sobre" class="reveal">
+        <h2 class="section-title">Nossa História</h2>
+        <div class="sobre-container">
+            <div class="sobre-text">
+                <p>Fundada há mais de duas décadas, a <strong>Pizzaria La Bella</strong> nasceu do sonho de trazer o
+                    autêntico sabor napolitano para a nossa cidade. Nossa tradição passa de geração em geração, mantendo
+                    a receita secreta da nossa massa de fermentação natural e do molho de tomates frescos.</p>
+                <p>Aqui, valorizamos os momentos em família. Criamos um ambiente acolhedor, espaçoso e climatizado para
+                    você se sentir em casa. E para a tranquilidade dos pais, contamos com uma <strong>brinquedoteca
+                        completa e segura</strong>, garantindo a diversão dos pequenos enquanto você saboreia sua pizza
+                    favorita.</p>
+            </div>
+            <div class="sobre-images">
+                <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                    alt="Ambiente do restaurante acolhedor" title="Nosso Salão">
+                <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                    alt="Forno a lenha" title="Forno a Lenha">
+                <img src="img/parque.jpg" alt="Espaço Kids Brinquedoteca" title="Espaço Kids">
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. SEÇÃO CARDÁPIO -->
+    <section id="cardapio" class="reveal">
+        <h2 class="section-title">Nosso Cardápio</h2>
+        <p class="cardapio-desc">Mais de 40 sabores criados por nossos pizzaiolos experientes. Das clássicas às nossas
+            especialidades exclusivas da casa.</p>
+
+        <div class="pizzas-destaque">
+            <!-- Pizza 1 -->
+            <div class="pizza-card">
+                <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                    alt="Pizza Margherita">
+                <div class="pizza-info">
+                    <h3>Margherita Clássica</h3>
+                    <p>Molho de tomate fresco, mozzarella de búfala, manjericão e azeite extra virgem.</p>
+                </div>
+            </div>
+            <!-- Pizza 2 -->
+            <div class="pizza-card">
+                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                    alt="Pizza Pepperoni">
+                <div class="pizza-info">
+                    <h3>Pepperoni Artesanal</h3>
+                    <p>Mussarela derretida coberta com fatias generosas de pepperoni defumado.</p>
+                </div>
+            </div>
+            <!-- Pizza 3 -->
+            <div class="pizza-card">
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                    alt="Pizza Quatro Queijos">
+                <div class="pizza-info">
+                    <h3>Quatro Queijos</h3>
+                    <p>Combinação perfeita de mussarela, provolone, parmesão e o autêntico gorgonzola.</p>
+                </div>
+            </div>
+        </div>
+
+        <a href="cardapio.html" class="btn btn-primary">Ver Cardápio Completo</a>
+    </section>
+
+    <!-- 5. SEÇÃO DELIVERY -->
+    <section id="delivery" class="reveal">
+        <h2 class="section-title">Deu fome? Pede um Delivery!</h2>
+        <p>A mesma qualidade do nosso forno direto para a sua casa. Embalagens especiais que mantêm sua pizza quentinha
+            e crocante.</p>
+        <a href="delivery.html" class="btn btn-outline">Pedir Agora</a>
+    </section>
+
+    <!-- 6 e 7. SEÇÃO LOCALIZAÇÃO E HORÁRIOS -->
+    <section id="localizacao" class="reveal">
+        <h2 class="section-title">Onde estamos</h2>
+        <div class="loc-container">
+            <div class="map-container">
+                <!-- Mapa Iframe do Google Maps (Localização fictícia para o layout) -->
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14629.810594344406!2d-46.6661955!3d-23.5521666!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce58334465d6c5%3A0xc3219fdf1904a44b!2sAv.%20Paulista%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1683141123456!5m2!1spt-BR!2sbr"
+                    allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+
+            <div class="info-container">
+                <div class="info-item">
+                    <h3><i class="fa-solid fa-location-dot"></i> Endereço</h3>
+                    <p>Avenida das Pizzas, 1234<br>Bairro Gastronômico<br>Cidade - Estado, 00000-000</p>
+                </div>
+
+                <div class="info-item">
+                    <h3><i class="fa-solid fa-clock"></i> Funcionamento</h3>
+                    <p><strong>Segunda a Domingo</strong><br>18:00 às 23:00</p>
+                </div>
+
+                <div class="info-item">
+                    <h3><i class="fa-solid fa-phone"></i> Contato</h3>
+                    <p>(11) 99999-9999<br>(11) 3333-3333</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. FOOTER / REDES SOCIAIS -->
+    <footer>
+        <div class="social-icons">
+            <a href="https://wa.me/5511999999999" target="_blank" title="WhatsApp"><i
+                    class="fa-brands fa-whatsapp"></i></a>
+            <a href="https://instagram.com" target="_blank" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://facebook.com" target="_blank" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        </div>
+        <p>&copy; 2023 Pizzaria La Bella. Todos os direitos reservados. Design moderno e responsivo.</p>
+    </footer>
+
+    <!-- ==========================================
+         INÍCIO DO JAVASCRIPT (Equivalente ao script.js)
+         ========================================== -->
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
